@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3 uid="uid://d3ak135wn4p33"]
+
+[ext_resource type="PackedScene" uid="uid://b1hv8tita68di" path="res://Mutants/slime_air.tscn" id="1_ak5v8"]
+[ext_resource type="PackedScene" uid="uid://cpueuny3gdttk" path="res://Mutants/slime_earth.tscn" id="2_x033f"]
+[ext_resource type="PackedScene" uid="uid://b45haavswlgyj" path="res://Mutants/slime_fire.tscn" id="3_rdbpf"]
+[ext_resource type="PackedScene" uid="uid://gr0dehsast3t" path="res://Mutants/slime_water.tscn" id="4_oho3u"]
+
+[node name="TestScene" type="Node2D"]
+scale = Vector2(2, 2)
+
+[node name="Slime" parent="." instance=ExtResource("1_ak5v8")]
+position = Vector2(32, 32)
+animation = 1
+
+[node name="Slime3" parent="." instance=ExtResource("2_x033f")]
+position = Vector2(96, 32)
+animation = 1
+
+[node name="Slime5" parent="." instance=ExtResource("3_rdbpf")]
+position = Vector2(160, 32)
+animation = 1
+
+[node name="Slime7" parent="." instance=ExtResource("4_oho3u")]
+position = Vector2(224, 32)
+animation = 1

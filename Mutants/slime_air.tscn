@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b1hv8tita68di"]
+
+[ext_resource type="PackedScene" uid="uid://b5br5donu40pg" path="res://Mutants/slime_greyscale.tscn" id="1_fmq0f"]
+
+[node name="Slime" instance=ExtResource("1_fmq0f")]
+
+[node name="Sprite2D" parent="." index="0"]
+self_modulate = Color(0.956863, 0.972549, 0.976471, 1)
